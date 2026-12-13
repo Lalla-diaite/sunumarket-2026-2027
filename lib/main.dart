@@ -34,7 +34,7 @@ class MyApp extends StatelessWidget {
       home:Scaffold(
         backgroundColor: Colors.green,
         appBar: AppBar(title: const Text('Hello Flutter')),
-        body: const Center(child: Text('Bienvenue !')),
+        body: const Center(child: Text('Bienvenue dans flutter la ou les lignes de code sont nos refuges!')),
       ),
     );
   }
